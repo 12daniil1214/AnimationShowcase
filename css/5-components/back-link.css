@@ -1,0 +1,6 @@
+/* Компонент c-back-link: ссылка «Назад». */
+.c-back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--text-muted);
+}

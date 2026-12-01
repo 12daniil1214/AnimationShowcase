@@ -1,0 +1,35 @@
+/*
+ * Точка входа стилей. Слои подключаются по методологии ITCSS
+ * (от общих правил с малой специфичностью к частным с большой):
+ *   1 Settings   — переменные
+ *   2 Generic    — сброс стилей
+ *   3 Elements   — стили голых HTML-элементов
+ *   4 Objects    — безымянные структурные шаблоны (o-)
+ *   5 Components — оформленные компоненты интерфейса (c-), по БЭМ
+ *   6 Utilities  — вспомогательные классы с высоким приоритетом (u-)
+ */
+@import url("1-settings/variables.css");
+@import url("2-generic/reset.css");
+@import url("3-elements/base.css");
+@import url("4-objects/container.css");
+@import url("4-objects/section.css");
+@import url("4-objects/grid.css");
+@import url("5-components/header.css");
+@import url("5-components/logo.css");
+@import url("5-components/nav.css");
+@import url("5-components/burger.css");
+@import url("5-components/hero.css");
+@import url("5-components/button.css");
+@import url("5-components/page-hero.css");
+@import url("5-components/card.css");
+@import url("5-components/tag.css");
+@import url("5-components/back-link.css");
+@import url("5-components/filters.css");
+@import url("5-components/empty.css");
+@import url("5-components/detail.css");
+@import url("5-components/spec-table.css");
+@import url("5-components/about.css");
+@import url("5-components/figure.css");
+@import url("5-components/footer.css");
+@import url("6-utilities/utilities.css");
+@import url("5-components/theme-toggle.css");

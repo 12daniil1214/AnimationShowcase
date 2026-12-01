@@ -1,0 +1,12 @@
+/* Слой 4. Objects: вертикальные отступы секций страницы. */
+.o-section {
+  padding: 20px 0 76px;
+}
+
+.o-section--detail {
+  padding: 38px 0 80px;
+}
+
+.o-section--about {
+  padding: 25px 0 80px;
+}

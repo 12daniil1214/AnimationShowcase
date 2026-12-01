@@ -1,0 +1,13 @@
+/* Слой 4. Objects: центрирующий контейнер. */
+.o-container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+@media (max-width: 480px) {
+  .o-container {
+    padding: 0 16px;
+  }
+}

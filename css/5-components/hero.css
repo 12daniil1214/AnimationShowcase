@@ -1,0 +1,76 @@
+/* Компонент c-hero: главный экран главной страницы. */
+.c-hero {
+  padding: 76px 0 70px;
+}
+
+.c-hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.c-hero__eyebrow {
+  color: var(--accent-2);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: .82rem;
+  margin-bottom: 14px;
+}
+
+.c-hero__title {
+  font-size: clamp(2.1rem, 5vw, 3.5rem);
+  margin-bottom: 20px;
+}
+
+.c-hero__subtitle {
+  max-width: 560px;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 28px;
+}
+
+.c-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.c-hero__visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.c-hero__img {
+  width: 100%;
+  max-width: 410px;
+  max-height: 360px;
+  object-fit: contain;
+}
+
+@media (max-width: 800px) {
+  .c-hero {
+    padding: 45px 0;
+  }
+
+  .c-hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .c-hero__visual {
+    order: -1;
+    min-height: 220px;
+  }
+
+  .c-hero__img {
+    max-height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .c-hero__actions {
+    flex-direction: column;
+  }
+}

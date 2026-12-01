@@ -1,0 +1,16 @@
+/* Компонент c-page-hero: заголовочный блок внутренних страниц. */
+.c-page-hero {
+  padding: 48px 0 26px;
+  text-align: center;
+}
+
+.c-page-hero__title {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  margin-bottom: 10px;
+}
+
+.c-page-hero__subtitle {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--text-muted);
+}

@@ -1,0 +1,10 @@
+/* Компонент c-empty: сообщение «ничего не найдено». */
+.c-empty {
+  padding: 45px 0;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.c-empty[hidden] {
+  display: none;
+}

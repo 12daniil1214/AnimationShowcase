@@ -1,0 +1,34 @@
+/* Компонент c-btn: кнопка-ссылка. Модификаторы: --primary, --ghost. */
+.c-btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.c-btn--primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.c-btn--primary:hover {
+  background: var(--accent-hover);
+  color: white;
+}
+
+.c-btn--ghost {
+  color: var(--text);
+}
+
+.c-btn--ghost:hover {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+@media (max-width: 480px) {
+  .c-btn {
+    text-align: center;
+  }
+}

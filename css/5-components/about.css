@@ -1,0 +1,42 @@
+/* Компонент c-about: страница «О проекте». */
+.c-about {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 42px;
+  align-items: start;
+}
+
+.c-about__text {
+  color: var(--text-muted);
+}
+
+.c-about__title {
+  margin: 25px 0 10px;
+  font-size: 1.25rem;
+  color: var(--text);
+}
+
+.c-about__title:first-child {
+  margin-top: 0;
+}
+
+.c-about__list {
+  list-style: disc;
+  padding-left: 22px;
+}
+
+.c-about__list-item {
+  margin: 8px 0;
+}
+
+.c-about__term {
+  margin-top: 13px;
+  color: var(--accent-2);
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .c-about {
+    grid-template-columns: 1fr;
+  }
+}

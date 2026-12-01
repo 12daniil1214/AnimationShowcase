@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animation Showcase — Главная</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <header class="c-header">
+    <div class="o-container c-header__inner">
+      <a href="index.html" class="c-logo"><span class="c-logo__icon">▶</span><span class="c-logo__text">Animation<span class="c-logo__accent">Showcase</span></span></a>
+      <div class="c-header__actions">
+      <nav class="c-nav" aria-label="Главная навигация">
+        <a class="c-nav__link c-nav__link--active" href="index.html">Главная</a>
+        <a class="c-nav__link" href="catalog.html">Каталог</a>
+        <a class="c-nav__link" href="about.html">О проекте</a>
+      </nav>
+      <button class="c-theme-toggle" type="button" aria-label="Включить светлую тему" title="Включить светлую тему">
+        <span class="c-theme-toggle__icon" aria-hidden="true">☀️</span>
+      </button>
+      </div>
+      <button class="c-burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="c-burger__line"></span><span class="c-burger__line"></span><span class="c-burger__line"></span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="c-hero">
+      <div class="o-container c-hero__inner">
+        <div class="c-hero__text">
+          <p class="c-hero__eyebrow">Animation Showcase</p>
+          <h1 class="c-hero__title">Анимации игровых <span class="u-accent">персонажей</span></h1>
+          <p class="c-hero__subtitle">Изучайте движения игровых персонажей, сравнивайте анимации и знакомьтесь с их
+            характеристиками. Выберите игру в каталоге, чтобы посмотреть доступные анимации.</p>
+          <div class="c-hero__actions">
+            <a href="catalog.html" class="c-btn c-btn--primary">Перейти в каталог</a>
+            <a href="about.html" class="c-btn c-btn--ghost">О проекте</a>
+          </div>
+        </div>
+        <div class="c-hero__visual"><img src="img/Asgore Dreemurr.gif" alt="Анимация атаки рыцаря" class="c-hero__img"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="c-footer">
+    <div class="o-container c-footer__inner">
+      <div>
+        <h3 class="c-footer__title">AnimationShowcase</h3>
+        <p class="c-footer__text">Демонстрация анимаций игровых персонажей.</p>
+      </div>
+      <div>
+        <h3 class="c-footer__title">Навигация</h3>
+        <div class="c-footer__links"><a class="c-footer__link" href="index.html">Главная</a><a class="c-footer__link" href="catalog.html">Каталог</a><a class="c-footer__link" href="about.html">О проекте</a></div>
+      </div>
+    </div>
+    <div class="c-footer__bottom">© 2026 AnimationShowcase. Учебный проект.</div>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

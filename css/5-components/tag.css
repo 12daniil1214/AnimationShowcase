@@ -1,0 +1,10 @@
+/* Компонент c-tag: метка категории. */
+.c-tag {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 4px 9px;
+  border-radius: 5px;
+  background: var(--surface-3);
+  color: var(--accent-2);
+  font-size: .8rem;
+}

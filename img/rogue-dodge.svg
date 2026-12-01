@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <style>
+        .rogue { animation: dodge 1s ease-in-out infinite; transform-origin: 100px 140px; }
+        @keyframes dodge {
+            0%   { transform: translateX(0)    rotate(0deg); }
+            40%  { transform: translateX(-40px) rotate(-90deg); }
+            80%  { transform: translateX(-80px) rotate(-180deg); }
+            100% { transform: translateX(0)    rotate(-360deg); }
+        }
+    </style>
+    <g class="rogue">
+        <circle cx="100" cy="90" r="22" fill="#f39c12"/>
+        <rect x="88" y="112" width="24" height="46" rx="6" fill="#d68910"/>
+    </g>
+</svg>

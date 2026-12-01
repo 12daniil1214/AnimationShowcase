@@ -1,0 +1,32 @@
+/* Компонент c-header: шапка сайта. */
+.c-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.c-header__inner {
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Навигация и переключатель темы располагаются общей группой справа. */
+.c-header__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 680px) {
+  .c-header__actions {
+    margin-left: auto;
+  }
+}

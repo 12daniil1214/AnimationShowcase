@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <style>
+        .archer { animation: breathe 2s ease-in-out infinite; transform-origin: 100px 140px; }
+        @keyframes breathe {
+            0%, 100% { transform: scaleY(1); }
+            50%      { transform: scaleY(1.04); }
+        }
+    </style>
+    <g class="archer">
+        <circle cx="100" cy="90" r="22" fill="#2ecc71"/>
+        <rect x="88" y="112" width="24" height="48" rx="6" fill="#27ae60"/>
+        <!-- Лук -->
+        <path d="M60 80 Q40 120 60 160" stroke="#e67e22" stroke-width="6" fill="none"/>
+        <line x1="60" y1="80" x2="60" y2="160" stroke="#ccc" stroke-width="1.5"/>
+    </g>
+</svg>

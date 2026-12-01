@@ -1,0 +1,8 @@
+/* Слой 6. Utilities: однозадачные классы с наивысшим приоритетом. */
+.u-accent {
+  color: var(--accent-2);
+}
+
+.u-hidden {
+  display: none !important;
+}

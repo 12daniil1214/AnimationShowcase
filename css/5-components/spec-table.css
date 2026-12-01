@@ -1,0 +1,25 @@
+/* Компонент c-spec-table: таблица характеристик. */
+.c-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+}
+
+.c-spec-table__head,
+.c-spec-table__cell {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.c-spec-table__head {
+  color: var(--accent-2);
+  font-size: .88rem;
+}
+
+@media (max-width: 480px) {
+  .c-spec-table__head,
+  .c-spec-table__cell {
+    padding: 10px 8px;
+  }
+}

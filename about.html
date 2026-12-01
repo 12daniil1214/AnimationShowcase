@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О проекте — Animation Showcase</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+  <header class="c-header">
+    <div class="o-container c-header__inner">
+      <a href="index.html" class="c-logo"><span class="c-logo__icon">▶</span><span class="c-logo__text">Animation<span class="c-logo__accent">Showcase</span></span></a>
+      <div class="c-header__actions">
+      <nav class="c-nav" aria-label="Главная навигация">
+        <a class="c-nav__link" href="index.html">Главная</a>
+        <a class="c-nav__link" href="catalog.html">Каталог</a>
+        <a class="c-nav__link c-nav__link--active" href="about.html">О проекте</a>
+      </nav>
+      <button class="c-theme-toggle" type="button" aria-label="Включить светлую тему" title="Включить светлую тему">
+        <span class="c-theme-toggle__icon" aria-hidden="true">☀️</span>
+      </button>
+      </div>
+      <button class="c-burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="c-burger__line"></span><span class="c-burger__line"></span><span class="c-burger__line"></span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="c-page-hero">
+      <div class="o-container">
+        <h1 class="c-page-hero__title">О <span class="u-accent">проекте</span></h1>
+        <p class="c-page-hero__subtitle">Краткая информация о сайте и его назначении.</p>
+      </div>
+    </section>
+    <section class="o-section o-section--about">
+      <div class="o-container c-about">
+        <article class="c-about__text">
+          <h2 class="c-about__title">Цель проекта</h2>
+          <p><strong>AnimationShowcase</strong> — учебный проект для демонстрации анимаций игровых персонажей. Сайт
+            помогает просматривать примеры движений и знакомиться с их характеристиками.</p>
+          <h2 class="c-about__title">Структура сайта</h2>
+          <ul class="c-about__list">
+            <li class="c-about__list-item"><strong>Главная</strong> — описание сайта и пример анимации.</li>
+            <li class="c-about__list-item"><strong>Каталог</strong> — список игр, доступных для просмотра.</li>
+            <li class="c-about__list-item"><strong>Галерея игры</strong> — набор анимаций выбранной игры.</li>
+            <li class="c-about__list-item"><strong>Анимация</strong> — просмотр анимации и таблица её характеристик.</li>
+            <li class="c-about__list-item"><strong>О проекте</strong> — информация о назначении и реализации сайта.</li>
+          </ul>
+          <h2 class="c-about__title">Технологии</h2>
+          <dl class="c-about__terms">
+            <dt class="c-about__term">HTML5</dt>
+            <dd>Структура и содержимое страниц.</dd>
+            <dt class="c-about__term">CSS3</dt>
+            <dd>Оформление по БЭМ и ITCSS, сетки и адаптация под разные экраны.</dd>
+            <dt class="c-about__term">JavaScript (ES-модули)</dt>
+            <dd>Вывод каталога, фильтрация и передача данных между страницами.</dd>
+          </dl>
+        </article>
+        <aside class="c-about__aside">
+          <figure class="c-figure">
+            <img class="c-figure__img" src="img/Dog in the car.gif" alt="Пример игровой анимации">
+            <figcaption class="c-figure__caption">Пример анимации из коллекции</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="c-footer">
+    <div class="o-container c-footer__inner">
+      <div>
+        <h3 class="c-footer__title">AnimationShowcase</h3>
+        <p class="c-footer__text">Демонстрация анимаций игровых персонажей.</p>
+      </div>
+      <div>
+        <h3 class="c-footer__title">Навигация</h3>
+        <div class="c-footer__links"><a class="c-footer__link" href="index.html">Главная</a><a class="c-footer__link" href="catalog.html">Каталог</a><a class="c-footer__link" href="about.html">О проекте</a></div>
+      </div>
+    </div>
+    <div class="c-footer__bottom">© 2026 AnimationShowcase. Учебный проект.</div>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

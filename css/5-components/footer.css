@@ -1,0 +1,54 @@
+/* Компонент c-footer: подвал сайта. */
+.c-footer {
+  margin-top: auto;
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+}
+
+.c-footer__inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 30px;
+  padding-top: 32px;
+  padding-bottom: 28px;
+}
+
+.c-footer__title {
+  margin-bottom: 9px;
+  font-size: 1rem;
+}
+
+.c-footer__text,
+.c-footer__links {
+  color: var(--text-muted);
+  font-size: .9rem;
+}
+
+.c-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.c-footer__link {
+  color: var(--text-muted);
+}
+
+.c-footer__bottom {
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  text-align: center;
+  font-size: .82rem;
+}
+
+@media (max-width: 680px) {
+  .c-footer__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .c-footer__links {
+    justify-content: center;
+  }
+}

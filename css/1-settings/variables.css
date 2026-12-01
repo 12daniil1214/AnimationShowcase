@@ -1,0 +1,37 @@
+/* Слой 1. Settings: цветовая палитра, размеры, шрифты. */
+:root {
+  color-scheme: dark;
+  --bg: #11131d;
+  --bg-alt: #191c29;
+  --surface: #202435;
+  --surface-2: #292f43;
+  --surface-3: #303650;
+  --border: #343b52;
+  --text: #eef0f7;
+  --text-muted: #a7aec2;
+  --accent: #8174df;
+  --accent-hover: #7164ce;
+  --accent-2: #75c9df;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --container: 1160px;
+  --header-height: 70px;
+  --font-body: Arial, sans-serif;
+  --font-head: Arial, sans-serif;
+}
+
+/* Светлая тема: значения переопределяют общие CSS-переменные. */
+body[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f6fa;
+  --bg-alt: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #eef0f7;
+  --surface-3: #e3e6f0;
+  --border: #d7dbea;
+  --text: #202338;
+  --text-muted: #626b82;
+  --accent: #6758c9;
+  --accent-hover: #5546b7;
+  --accent-2: #287f9b;
+}
